@@ -1,6 +1,6 @@
 Welcome to the prl-seminar-junior wiki!
 
-[Fall 2019](Fall-2019)
+[Spring 2020](Spring-2020)
 
 Mailing list: [`pl-sem-jr@lists.ccs.neu.edu`](https://lists.ccs.neu.edu/bin/listinfo/pl-sem-jr).
 
