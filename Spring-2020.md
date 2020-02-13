@@ -1,3 +1,10 @@
+## Schedule
+
+Monday 9:30-10:30 am  
+@ WVH 166/168
+
+## Meetings Info
+
 ### Mon, Feb 17 (10 am)
 
 Skim [Incorrectness logic (POPL 2020)](https://popl20.sigplan.org/details/POPL-2020-Research-Papers/22/Incorrectness-Logic): [pdf](https://dl.acm.org/doi/pdf/10.1145/3371078?download=true), [video](https://youtu.be/wYFKm2uSuO4)
