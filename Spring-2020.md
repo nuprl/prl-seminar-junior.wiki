@@ -13,7 +13,7 @@ Skim [Incorrectness logic (POPL 2020)](https://popl20.sigplan.org/details/POPL-2
 
 * Probabilistic Programming (sources?)
 * Agda ([Wadler's and others PLFA book](https://plfa.github.io/), Conor McBride's lectures)
-* (Algebraic) Effects & Extensible Effects (Cartwright & Felleisen, [Oleg Kiselev](http://okmij.org/ftp/Computation/having-effect.html))
+* (Algebraic) Effects & Extensible Effects (Cartwright & Felleisen, [Oleg Kiselev](http://okmij.org/ftp/Computation/having-effect.html), [Andrej Bauer](https://arxiv.org/abs/1807.05923))
 * Category Theory (Steve Awodey, Basic Category Theory, Emily Riehl)
 * Functional Reactive Programming
 * Subtyping (?)
