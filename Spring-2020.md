@@ -11,21 +11,23 @@ Skim [Incorrectness logic (POPL 2020)](https://popl20.sigplan.org/details/POPL-2
 
 ### Intro Meeting (Wed, Feb 12)
 
+**Possible Topics**
+
 * Probabilistic Programming (sources?)
 * Agda ([Wadler's and others PLFA book](https://plfa.github.io/), Conor McBride's lectures)
 * (Algebraic) Effects & Extensible Effects (Cartwright & Felleisen, [Oleg Kiselev](http://okmij.org/ftp/Computation/having-effect.html), [Andrej Bauer](https://arxiv.org/abs/1807.05923))
 * Category Theory (Steve Awodey, Basic Category Theory, Emily Riehl)
 * Functional Reactive Programming
 * Subtyping (?)
-* [On the expressive power of programming languages](https://www.youtube.com/watch?v=43XaZEn2aLc) (talk by Shriram basing on [Matthias' paper](https://www.sciencedirect.com/science/article/pii/016764239190036W))
 * Quantum Computing/Programming (Robert Rand, [quantum.country](https://quantum.country/), Selinger Quantum lambda-calculus).
 
-Random good papers
+**Random Good Papers**
 
 * Scheme papers by Guy Steele
 * Cardelli's tail recursion
 * [Does Blame Shifting Work?](https://dl.acm.org/doi/10.1145/3371133) (POPL 2020)
 * Incorrectness logics (POPL 2020)
+* [On the expressive power of programming languages](https://www.youtube.com/watch?v=43XaZEn2aLc) (talk by Shriram basing on [Matthias' paper](https://www.sciencedirect.com/science/article/pii/016764239190036W))
 
 Rejected topics
 
