@@ -7,7 +7,13 @@ Monday 9:30-10:30 am
 
 ### Mon, Feb 17 (10 am)
 
-Skim [Incorrectness logic (POPL 2020)](https://popl20.sigplan.org/details/POPL-2020-Research-Papers/22/Incorrectness-Logic): [pdf](https://dl.acm.org/doi/pdf/10.1145/3371078?download=true), [video](https://youtu.be/wYFKm2uSuO4)
+Postmortem:
+* We went through sections 1 and 2. Started 3.1 and discussed the first example there.
+
+* Next time: we are going to continue.
+
+To prepare:
+* Skim [Incorrectness logic (POPL 2020)](https://popl20.sigplan.org/details/POPL-2020-Research-Papers/22/Incorrectness-Logic): [pdf](https://dl.acm.org/doi/pdf/10.1145/3371078?download=true), [video](https://youtu.be/wYFKm2uSuO4)
 
 ### Intro Meeting (Wed, Feb 12)
 
