@@ -5,6 +5,16 @@ Monday 9:30-10:30 am
 
 ## Meetings Info
 
+### Mon, Feb 24 (9:30 am)
+
+Postmortem:
+* We went through sections 3 and ~half of 4, including good portion of proof system rules from Fig. 2 and 3 in Section 4.
+
+* Next time: wrap up with Incorrectnes logic by watching the POPL talk. Decide what to do next. Two main options are:
+
+  * Agda book (PLFA),
+  * Category theory.
+
 ### Mon, Feb 17 (10 am)
 
 Postmortem:
