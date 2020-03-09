@@ -5,12 +5,18 @@ Monday 9:30-10:30 am
 
 ## Meetings Info
 
+### Mon, Mar 9 (9:30 am)
+
+* Listened to ~2/3 of the [POPL talk](https://youtu.be/wYFKm2uSuO4) on Incorrectness logic — a nice summary of the main idea, not very smooth in explaining the technical details.
+
+* Dove into Condorcet voting a little bit and decided to follow up with yet another poll to chose the topic between the two main contenders, Agda and Category Theory.
+
 ### Mon, Feb 24 (9:30 am)
 
 Postmortem:
-* We went through sections 3 and ~half of 4, including good portion of proof system rules from Fig. 2 and 3 in Section 4.
+* We went through sections 3 and ~half of 4, including a good portion of proof system rules from Fig. 2 and 3 in Section 4.
 
-* Next time: wrap up with Incorrectnes logic by watching the POPL talk. Decide what to do next. Two main options are:
+* Next time: wrap up with Incorrectness logic by watching the POPL talk. Decide what to do next. Two main options are:
 
   * Agda book (PLFA),
   * Category theory.
