@@ -12,7 +12,7 @@ Monday 9:30-10:30 am
 **Outcomes**  
 To prepare for the next meeting, read sections 1.1 – 1.5 of [Steven Awodey's book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf) (as usual, if you don't, come anyway — we'll go through the material anyway).
 
-**Datails**  
+**Details**  
 
 * We should decide if we want a general introduction or more CS/PL-related one. The people who spoke out seem to lean towards the latter.
 
