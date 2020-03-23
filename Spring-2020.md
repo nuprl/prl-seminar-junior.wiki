@@ -1,9 +1,38 @@
 ## Schedule
 
 Monday 9:30-10:30 am  
-@ WVH 166/168
+@ WVH 166/168 / [Google.Meet]()
 
 ## Meetings Info
+
+### Mon, Mar 23 (9:30 am)
+
+**Present:** Alexi, Artem, Ellen, Julia, Max, Olek
+
+**Outcomes**  
+To prepare for the next meeting, read sections 1.1 – 1.5 of [Steven Awodey's book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf) (as usual, if you don't, come anyway — we'll go through the material anyway).
+
+**Datails**  
+
+* We should decide if we want a general introduction or more CS/PL-related one. The people who spoke out seem to lean towards the latter.
+
+* Alternatives for the (text)books discussed
+
+  * [Emily Reihl's book](http://www.math.jhu.edu/~eriehl/context.pdf) — Olek has experience with it: seems more on the Math side of things (no apparent PL-related topics/examples covered), assumes some familiarity with abstract algebra (groups). Max suggests taking a look at Chapter 2 when it comes to it.
+
+  * Awodey's book — Artem has experience with it: assumes some familiarity with abstract algebra (monoids), has PL-related examples (STLC), most gentle introduction from what was discussed, it seems. We decided to start with it.
+
+Max suggested two sets of lecture notes that might be more useful for a PL researcher (semanticist), but which seem deeper and might be worth looking at a little bit later in the course:
+
+* Edward Morehouse's OPLSS notes from [2015](https://emorehouse.wescreates.wesleyan.edu/research/notes/intro_categorical_semantics.pdf) or [2016](https://emorehouse.wescreates.wesleyan.edu/research/notes/basic_category_theory.pdf) (the two seem very similar).
+
+*  Michael Shulman: [Categorical logic from a categorical point of view](https://mikeshulman.github.io/catlog/catlog.pdf) — especially Chap. 0.
+
+We will keep in touch with Max in the hope that he helps us to transition to these more advanced sources _gradually_.
+
+### Mon, Mar 16 (9:30 am)
+
+Skipped due to general confusion about the virus and stuff.
 
 ### Mon, Mar 9 (9:30 am)
 
