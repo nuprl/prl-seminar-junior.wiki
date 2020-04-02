@@ -5,6 +5,14 @@ Monday 9:30-10:30 am
 
 ## Meetings Info
 
+### Mon, Mar 30 (9:30 am)
+
+**Present:** Alexi, Artem, Cameron, Ellen, Julia, Olek
+
+**Summary:** we discussed examples of categories and non-categories from section 1.4 of [Steven Awodey's book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf).
+
+**Next meeting:** finish chapter 1 of [Steven Awodey's book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf) (we'll start with discussing section 1.5 on isomorphisms).
+
 ### Mon, Mar 23 (9:30 am)
 
 **Present:** Alexi, Artem, Ellen, Julia, Max, Olek
