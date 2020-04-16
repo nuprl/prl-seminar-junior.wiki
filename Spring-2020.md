@@ -1,24 +1,40 @@
 ## Schedule
 
 Monday 9:30-10:30 am  
-@ WVH 166/168 / [Google.Meet]()
+@ Google.Hangouts
 
 ## Meetings Info
+
+### Mon, Apr 13 (9:30 am)
+
+**Present:** Alexi, Artem, Cameron, Ellen, Julia, Kartik
+
+**Summary:** we started discussing free monoids (Section 1.7 of [Steven Awodey's book][Awodey]) but haven't finished.
+
+**Next meeting:** chapter 1 of [Steven Awodey's book][Awodey]; we'll start with finishing section 1.7, and move on from there.
+
+### Mon, Apr 6 (9:30 am)
+
+**Present:** Alexi, Artem, Cameron, Ellen, Julia, Kartik, Max, Olek
+
+**Summary:** we discussed isomorphisms (Section 1.5 of [Steven Awodey's book][Awodey]) and constructions on categories (Section 1.6).
+
+**Next meeting:** chapter 1 of [Steven Awodey's book][Awodey]; we'll start with finishing section 1.6, and move on from there.
 
 ### Mon, Mar 30 (9:30 am)
 
 **Present:** Alexi, Artem, Cameron, Ellen, Julia, Olek
 
-**Summary:** we discussed examples of categories and non-categories from section 1.4 of [Steven Awodey's book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf).
+**Summary:** we discussed examples of categories and non-categories from section 1.4 of [Steven Awodey's book][Awodey].
 
-**Next meeting:** finish chapter 1 of [Steven Awodey's book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf) (we'll start with discussing section 1.5 on isomorphisms).
+**Next meeting:** finish chapter 1 of [Steven Awodey's book][Awodey]; we'll start with discussing section 1.5 on isomorphisms.
 
 ### Mon, Mar 23 (9:30 am)
 
 **Present:** Alexi, Artem, Ellen, Julia, Max, Olek
 
 **Outcomes**  
-To prepare for the next meeting, read sections 1.1 – 1.5 of [Steven Awodey's book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf) (as usual, if you don't, come anyway — we'll go through the material anyway).
+To prepare for the next meeting, read sections 1.1 – 1.5 of [Steven Awodey's book][Awodey] (as usual, if you don't, come anyway — we'll go through the material anyway).
 
 **Details**  
 
@@ -91,3 +107,5 @@ To prepare:
 Rejected topics
 
 * HCI/DataViz (which papers?)
+
+[Awodey]: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf
