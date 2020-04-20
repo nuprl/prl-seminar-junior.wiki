@@ -4,6 +4,12 @@ Monday 9:30-10:30 am
 @ Google.Hangouts
 
 ## Meetings Info
+### Mon, Apr 20 (9.30 am)
+**Present:** Artem, Cameron, Julia, Kartik, Olek
+
+**Summary:** Finished Section 1.7 of [Steven Awodey's book][Awodey]. Plan to finish Ch-1 and exercises next time.
+
+Steven Awodey's [video lectures](https://www.youtube.com/playlist?list=PLGCr8P_YncjVjwAxrifKgcQYtbZ3zuPlb) from [OPLSS 2012](https://www.cs.uoregon.edu/research/summerschool/summer12/curriculum.html) are available online and might be a good supplement.
 
 ### Mon, Apr 13 (9:30 am)
 
