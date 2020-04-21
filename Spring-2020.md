@@ -7,7 +7,7 @@ Monday 9:30-10:30 am
 ### Mon, Apr 20 (9.30 am)
 **Present:** Artem, Cameron, Julia, Kartik, Olek
 
-**Summary:** Finished Section 1.7 of [Steven Awodey's book][Awodey] (free monopods and free categories). Plan to finish Ch-1 (1.8 about set-theoretic concerns, which maybe not so much relevant to us) and do the exercises next time.
+**Summary:** Finished Section 1.7 of [Steven Awodey's book][Awodey] (free monoids and free categories). Plan to finish Ch-1 (1.8 about set-theoretic concerns, which may be not so much relevant to us) and do the exercises for Ch. 1 next time.
 
 Steven Awodey's [video lectures](https://www.youtube.com/playlist?list=PLGCr8P_YncjVjwAxrifKgcQYtbZ3zuPlb) from [OPLSS 2012](https://www.cs.uoregon.edu/research/summerschool/summer12/curriculum.html) are available online and might be a good supplement.
 
