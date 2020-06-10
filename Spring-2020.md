@@ -1,9 +1,24 @@
 ## Schedule
 
-Monday 9:30-10:30 am  
-@ Google.Hangouts
+Thursday 3:00-4:00 PM @ Google.Meet  
+(**NOTE**: the time has been updated for the Summer term.)
 
-## Meetings Info
+## Meetings on May 28th, June 3rd
+
+**Present:** Artem, Cameron, Julia, Olek
+
+**Summary:** Awodey's book, Chap. 1, exercises 4–8.
+
+### Break on Weeks of May 11th and 18th
+
+### Apr 27th, May 4th
+
+**Summary:**
+
+* Awodey's book, Chap. 1, exercises 1–2.
+
+* Max's exercise about decidability of free categories.
+
 ### Mon, Apr 20 (9.30 am)
 **Present:** Artem, Cameron, Julia, Kartik, Olek
 
