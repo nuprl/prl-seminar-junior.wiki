@@ -5,6 +5,8 @@ Thursday 3:00-4:00 pm
 
 We are continuing with working through [Steven Awodey's book on Category Theory][Awodey](*) that we started on [[Spring-2020]].
 
+---
+**(*)** Note that we reference a freely available draft copy of the book, but we actually used the final version published by OxUP. There are differences, especially in the number of exercises.
 
 ## Meetings Info
 
