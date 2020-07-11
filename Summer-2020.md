@@ -10,6 +10,16 @@ We are continuing with working through [Steven Awodey's book on Category Theory]
 
 ## Meetings Info
 
+### Meeting on July 9th
+
+**Present:** Artem, Cameron, Julia.  
+**Summary:** Awodey's book, Chap. 2, up to (including) Example 2.5.
+
+### Meeting on June 10th
+
+**Present:** Artem, Cameron, Julia, Olek.  
+**Summary:** Awodey's book, Chap. 1, exercises 9–10.
+
 ### Meetings on May 28th, June 3rd
 
 **Present:** Artem, Cameron, Julia, Olek.  
