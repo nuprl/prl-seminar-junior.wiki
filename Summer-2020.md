@@ -10,6 +10,13 @@ We are continuing with working through [Steven Awodey's book on Category Theory]
 
 ## Meetings Info
 
+### Meeting on July 23rd
+
+**Present:** Artem, Donald, Julia, Olek.  
+**Summary:** Awodey's book, Chap. 2, finished section 2.1.
+
+*Note.* We got stuck on the statement that "free objects in many categories of algebras are also projective".
+
 ### Meeting on July 9th
 
 **Present:** Artem, Cameron, Julia.  
