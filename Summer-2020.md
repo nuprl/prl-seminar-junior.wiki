@@ -10,7 +10,7 @@ We are continuing with working through [Steven Awodey's book on Category Theory]
 
 ## Meetings Info
 
-### Meeting on July 23rd
+### Meeting on July 30th
 
 **Present:** Artem, Cameron, Julia, Olek.  
 **Summary:** Awodey's book, Chap. 2, started section 2.3 (completed the ultrafilters example).
