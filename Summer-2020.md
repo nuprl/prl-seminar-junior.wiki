@@ -16,7 +16,7 @@ We are continuing with working through [Steven Awodey's book on Category Theory]
 **Summary:** Awodey's book, Chap. 2, started section 2.3 (completed the ultrafilters example).
 
 * discussed the last statement in 2.1 about free monoid being projective -- an observation that, [following ncatlab](https://ncatlab.org/nlab/show/projective+object#ExistenceOfEnoughProjectives), employs adjunction between the free monoid and forgetful functors -- something we have not covered yet,
-* went through 2.2 (initial/terminal objects), which was mostly an easy ride, and
+* went through 2.2 (initial/terminal objects),
 * started 2.3, got through the first couple examples, and finished with the example of ultrafilters in boolean algebras corresponding to arrows into the terminal object there. 
 
 We will go on with 2.3 next week.
