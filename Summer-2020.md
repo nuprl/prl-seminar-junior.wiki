@@ -10,6 +10,25 @@ We are continuing with working through [Steven Awodey's book on Category Theory]
 
 ## Meetings Info
 
+### Meeting on August 13th
+
+**Present:** Artem, Cameron, Julia, Olek.  
+**Summary:** Awodey's book, Chap. 2.4–5 (products and product examples).
+
+We left wondering about "Curry-Howard non-isomorphism" (the book claims there is
+a functor from the category of proofs to the category of types,
+but not an isomorphism unless extra restrictions are imposed).  
+It appears that the category of types has a lot of equivalences between terms,
+i.e. beta-eta equivalent terms correspond to the same arrow.
+This, in particular, is important for the uniqueness of identity.
+But in the category of proofs, different proofs of the same proposition
+represent different arrows. Can we not build multiple identities then? Hmm.
+
+### Meeting on August 6th
+
+**Present:** Artem, Cameron, Julia.  
+**Summary:** Awodey's book, Chap. 2.3.
+
 ### Meeting on July 30th
 
 **Present:** Artem, Cameron, Julia, Olek.  
