@@ -10,6 +10,12 @@ We are continuing with working through [Steven Awodey's book on Category Theory]
 
 ## Meetings Info
 
+### Meeting on August 20th
+
+**Present:** Artem, Cameron, Donald, Julia, Olek.  
+**Summary:** Awodey's book, Chap. 2.6–7 (products and HOM-sets).
+
+
 ### Meeting on August 13th
 
 **Present:** Artem, Cameron, Julia, Olek.  
