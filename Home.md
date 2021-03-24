@@ -1,7 +1,10 @@
 Welcome to the prl-seminar-junior wiki!
 
-Mailing list: [`pl-sem-jr@lists.ccs.neu.edu`](https://lists.ccs.neu.edu/bin/listinfo/pl-sem-jr).
+**Mailing list:** [`pl-sem-jr@lists.ccs.neu.edu`](https://lists.ccs.neu.edu/bin/listinfo/pl-sem-jr).
 
+**Slack:** [#pl-sem-jr](https://prl-students.slack.com/archives/CEH5YM0R3).
+
+**Current Offering:** [Spring 2021](Spring-2021)
 
 ### History
 * [Spring 2021](Spring-2021)
