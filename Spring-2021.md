@@ -1,7 +1,8 @@
 ## Schedule
 
-Wednesday 2–3pm
-[Andrew's Zoom](zoom.us/my/ahwagner)
+Wednesdays 
+@ 2–3pm 
+in [Andrew's Zoom](zoom.us/my/ahwagner)
 
 ## Materials
 
