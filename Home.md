@@ -4,7 +4,7 @@ Mailing list: [`pl-sem-jr@lists.ccs.neu.edu`](https://lists.ccs.neu.edu/bin/list
 
 
 ### History
-
+* [Spring 2021](Spring-2021)
 * [Summer 2020](Summer-2020)
 * [Spring 2020](Spring-2020)
 * [Fall 2018–Spring 2019](https://github.com/PLJunior/Fall18)
