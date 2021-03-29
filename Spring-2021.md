@@ -19,7 +19,7 @@ We also use [Morehouse's notes](https://emorehouse.wescreates.wesleyan.edu/resea
 
 ## Meetings
 
-### 03/17/21
+### 03/24/21
 **Attendees:** Andrew, Artem, Cameron, Julia, Olek.
 
 **Summary:** We discussed more of OPLSS lecture 3. We made it to 3.2.2 in the notes.
