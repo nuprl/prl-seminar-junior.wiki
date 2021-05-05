@@ -19,6 +19,17 @@ We also use [Morehouse's notes](https://emorehouse.wescreates.wesleyan.edu/resea
 
 ## Meetings
 
+### 05/05/21
+**Attendees:** Artem, Cameron, Donald, Julia, Olek.
+
+**Summary:** We made it through 3.2.5 (contexts). Next stop: co-products.
+- Discussed structural rules.  
+  *Note.* Call-by-push-value book might have something on the categorical interpretation of linear types.
+- Found out that there is [another version of OPLSS notes](https://emorehouse.wescreates.wesleyan.edu/research/notes/intro_categorical_semantics.pdf),
+  which has more type theory-related stuff than [the version we were using](https://www.ioc.ee/~ed/research/notes/basic_category_theory.pdf).
+
+**Homework:** Watch the [first half of lecture 4](https://www.youtube.com/watch?v=7OkiKNmnwLY&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=14).
+
 ### 04/21/21
 **Attendees:** Andrew, Artem, Cameron, Donald, Julia, Olek.
 
