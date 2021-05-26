@@ -1,0 +1,29 @@
+## Schedule
+
+Mondays 
+@ 1:30–2:30pm
+in [Andrew's Zoom](zoom.us/my/ahwagner)
+
+## Materials
+
+As in [Summer 2020](Summer-2020),
+
+> We are continuing with working through Steven Awodey's book on Category Theory(*) that we started on [[Spring-2020]].
+>
+> ---
+> **(*)** [Contact Andrew](mailto:wagner.andr@northeastern.edu) for a copy.
+
+We are also going through Edward Morehouse's OPLSS '15 lecture series on Categorical Semantics for Proof Theory. 
+Donald has kindly published a de-noised [YouTube playlist](https://www.youtube.com/playlist?list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9). 
+We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R3/p1621697814003800?thread_ts=1620241765.025600&cid=CEH5YM0R3).
+
+## Meetings
+
+### 05/06/21
+**Attendees:** Andrew, Artem, Cameron, Donald, Julia.
+
+**Summary:** We made it through 3.3: Coproducts. We also discussed differences between OPLSS '15 vs. '16 notes, including "baby" type theory.
+
+**Homework:** Watch the Lecture 4 [Part 1](https://www.youtube.com/watch?v=7OkiKNmnwLY&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=14) and [Part 2](https://www.youtube.com/watch?v=gHo1D0fXtAw&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=15).
+
+**Scheduling:** We decided on a new regular meeting time, Mondays @ 1:30–2:30p. *Next week we are making an exception and meeting Wednesday, 6/2* instead of Monday, 5/31 (Memorial Day).
