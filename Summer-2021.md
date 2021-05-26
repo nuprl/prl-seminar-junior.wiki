@@ -26,4 +26,4 @@ We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R
 
 **Homework:** Watch the Lecture 4 [Part 1](https://www.youtube.com/watch?v=7OkiKNmnwLY&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=14) and [Part 2](https://www.youtube.com/watch?v=gHo1D0fXtAw&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=15).
 
-**Scheduling:** We decided on a new regular meeting time, Mondays @ 1:30–2:30p. *Next week we are making an exception and meeting Wednesday, 6/2* instead of Monday, 5/31 (Memorial Day).
+**Scheduling:** We decided on a new regular meeting time, Mondays @ 1:30–2:30p. *Next week we are making an exception and meeting Wednesday, 6/2 @ 1–2p* instead of Monday, 5/31 (Memorial Day).
