@@ -19,6 +19,13 @@ We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R
 
 ## Meetings
 
+### 06/02/21
+**Attendees:** Andrew, Artem, Donald, Julia, Olek.
+
+**Summary:** We made it through 3.4.1: Exponentials of Objects.
+
+**Homework:** Watch (or rewatch) Lecture 4 [Part 1](https://www.youtube.com/watch?v=7OkiKNmnwLY&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=14) and [Part 2](https://www.youtube.com/watch?v=gHo1D0fXtAw&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=15). Read through the end of Chapter 3 in the notes.
+
 ### 05/06/21
 **Attendees:** Andrew, Artem, Cameron, Donald, Julia.
 
