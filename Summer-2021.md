@@ -25,7 +25,7 @@ We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R
 
 **Homework:** Watch Lecture 4 [Part 3](https://www.youtube.com/watch?v=4lAEWRdA66w&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=16) and [Part 4](https://www.youtube.com/watch?v=gHo1D0fXtAw&list=PL7MEO_rhMCKH1h8djbokyI3nU7yBiN7k9&index=17).
 
-Scheduling Note: *For next week only:* Rescheduling to Weds 06/09, 1:30–2:30p.
+***SCHEDULING NOTE:*** *For next week only:* Rescheduling to Weds 06/09, 1:30–2:30p.
 
 ### 06/02/21
 **Attendees:** Andrew, Artem, Donald, Julia, Olek.
