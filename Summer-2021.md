@@ -18,7 +18,7 @@ Donald has kindly published a de-noised [YouTube playlist](https://www.youtube.c
 We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R3/p1621697814003800?thread_ts=1620241765.025600&cid=CEH5YM0R3).
 
 ## Meetings
-### 06/02/21
+### 06/07/21
 **Attendees:** Andrew, Artem, Donald, Julia, Olek.
 
 **Summary:** We made it through Chapter 3! There was some confusion about the interpretation of judgments vs. terms, which came from a notational update (downgrade?) between versions of the notes.
@@ -27,7 +27,7 @@ We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R
 
 Scheduling Note: *For next week only:* Rescheduling to Weds 06/09, 1:30–2:30p.
 
-### 06/07/21
+### 06/02/21
 **Attendees:** Andrew, Artem, Donald, Julia, Olek.
 
 **Summary:** We made it through 3.4.1: Exponentials of Objects.
