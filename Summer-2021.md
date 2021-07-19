@@ -18,6 +18,14 @@ Donald has kindly published a de-noised [YouTube playlist](https://www.youtube.c
 We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R3/p1621697814003800?thread_ts=1620241765.025600&cid=CEH5YM0R3).
 
 ## Meetings
+
+### 07/19/21
+**Attendees:** Andrew, Artem, Julia, Olek.
+
+**Summary:** We looked at String Diagrams but weren't sure how to apply them. We're going to look to the 2016 lectures for help, since they aren't covered in the 2015 lectures.
+
+**Homework:** Watch [Lecture 4.4](https://www.cs.uoregon.edu/research/summerschool/summer16/lectures/Morehouse4-4.mp4).
+
 ### 06/07/21
 **Attendees:** Andrew, Artem, Donald, Julia, Olek.
 
