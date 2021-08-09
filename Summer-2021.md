@@ -19,6 +19,13 @@ We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R
 
 ## Meetings
 
+### 08/09/21
+**Attendees:** Andrew, Artem, Julia, Olek.
+
+**Summary:** We made it up to (but not including) Definition 4.3.2.3 in the notes. We continue to struggle reading string diagrams, and in particular relating them to their algebraic counterparts.
+
+**Homework:** Exercise 4.3.2.2 from the notes.
+
 ### 07/19/21
 **Attendees:** Andrew, Artem, Julia, Olek.
 
