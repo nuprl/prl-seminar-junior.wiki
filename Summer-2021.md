@@ -21,8 +21,11 @@ We also use [Morehouse's notes](https://prl-students.slack.com/archives/CEH5YM0R
 
 ### 08/30/21
 **Attendees:** Andrew, Artem, Julia, Olek.
+
 **Summary:** We (finally) finished 4.3.3. We spent some time drawing adjunction diagrams for the examples at the end of the section.
+
 **Homeowork:** Draw the diagram for Diagonal -| Prod.
+
 **Note:** We may not meet next week because of POPL response + start of semester.
 
 ### 08/09/21
