@@ -4,9 +4,10 @@ Welcome to the prl-seminar-junior wiki!
 
 **Slack:** [#pl-sem-jr](https://prl-students.slack.com/archives/CEH5YM0R3).
 
-**Current Offering:** [Summer 2021](Summer-2021)
+**Current Offering:** [Fall 2021](Fall-2021) 
 
 ### History
+* [Summer 2021](Summer-2021)
 * [Spring 2021](Spring-2021)
 * [Summer 2020](Summer-2020)
 * [Spring 2020](Spring-2020)
