@@ -1,5 +1,5 @@
-Fridays 
-@ 1:00–2:00pm 
+Mondays 
+@ 2:00–3:00pm 
 in [Olek's Zoom](https://zoom.us/my/olekgierczak)
 
 ## Materials
