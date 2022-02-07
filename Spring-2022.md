@@ -8,6 +8,13 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 
 ## Meetings
 
+### 2/7/22
+**Attendees:** Olek, Artem, Julia, John Li
+
+**Summary:** We continued reading [Relations](https://plfa.github.io/Relations/) up through the section **Monotonicity**.
+
+**Homework:** Do the `*-mono-<=` exercise, and if you can, read through strict inequality and do the exercises there.
+
 ### 1/31/22
 **Attendees:** Olek, Artem, Julia, John Li, Andrew
 
