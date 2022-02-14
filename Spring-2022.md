@@ -8,6 +8,14 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 
 ## Meetings
 
+### 2/14/22
+**Attendees:** Olek, Julia, Artem, John Li, Andrew
+
+**Summary:** We worked through the `*-mono-<=`, `<-trans`, `<=-iff-<`, and `<-trans-revisited` exercises. Next time, we will go over the remaining homework and start reading [Equality](https://plfa.github.io/Equality/)
+
+**Homework:** Do the `trichotomy` and `Bin-predicates` exercises.
+
+
 ### 2/7/22
 **Attendees:** Olek, Artem, Julia, John Li
 
