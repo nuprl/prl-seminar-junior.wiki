@@ -8,6 +8,13 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 
 ## Meetings
 
+### 2/21/22
+**Attendees:** Olek, Artem, John Li
+
+**Summary:** We worked through the `trichotomy` and `o+o=e`, exercises. We notably spent some time thinking about how to search for definitions, and found C-c C-z to be helpful for that. Next time, we will start reading [Equality](https://plfa.github.io/Equality/)
+
+**Homework:** Do the `o+o=e` and `Bin-predicates` exercises.
+
 ### 2/14/22
 **Attendees:** Olek, Julia, Artem, John Li, Andrew
 
