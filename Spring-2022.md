@@ -8,6 +8,13 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 
 ## Meetings
 
+### 2/28/22
+**Attendees:** Olek, Artem, John Li, Matt
+
+**Summary:** We started reading [Equality](https://plfa.github.io/Equality/), and got up to `Multiple Rewrites`. 
+
+**Homework:** Do `<=-Reasoning` if you're feeling particularly motivated.
+
 ### 2/21/22
 **Attendees:** Olek, Artem, John Li
 
