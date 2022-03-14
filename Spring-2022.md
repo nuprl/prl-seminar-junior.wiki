@@ -8,6 +8,14 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 
 ## Meetings
 
+### 3/14/22
+**Attendees:** Olek, Artem, John Li, Matt
+
+**Summary:** We continued reading [Equality](https://plfa.github.io/Equality/), and got hung up on `Rewriting Expanded`. We spent a while examining how the multi pattern match worked. We spent part of the time reading through the [McBride 2004 paper](http://strictlypositive.org/vfl.pdf) to see how with abstractions worked, and found the examples on page 20 somewhat informative. We also played around with some minimal examples, and found that the strategy for desugaring a with clause into a where defined helper function had some heuristics for argument ordering that weren't necessarily easy to follow. We failed to break these heuristics and convinced ourselves it would be hard to, assuming our understanding of how they work is correct!
+
+**Homework:** None for this week!
+
+
 ### 2/28/22
 **Attendees:** Olek, Artem, John Li, Matt
 
