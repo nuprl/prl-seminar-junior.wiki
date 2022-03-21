@@ -8,6 +8,13 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 
 ## Meetings
 
+### 3/21/22
+**Attendees:** Olek, Artem, John Li, Matt
+
+**Summary:** We finished reading [Equality](https://plfa.github.io/Equality/), and started reading [Isomorphism](https://plfa.github.io/Isomorphism/) up through `Isomorphism`. Next time we will continue reading with `Isomorphism as an equivalence`.
+
+**Homework:** None for this week!
+
 ### 3/14/22
 **Attendees:** Olek, Artem, John Li, Matt
 
