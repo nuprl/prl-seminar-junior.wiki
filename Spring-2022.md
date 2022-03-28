@@ -9,8 +9,8 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 ## Useful Keybindings Not Mentioned In Book
 
 <ul>
-    <li> C-c C-. - "agda2-goal-and-context-and-inferred": Goal type, context and inferred type</li>
-    <li> M-. - "agda2-goto-definition-keyboard": Go to definition of identifier under point</li>
+    <li> "C-c C-." - "agda2-goal-and-context-and-inferred": Goal type, context and inferred type</li>
+    <li> "M-." - "agda2-goto-definition-keyboard": Go to definition of identifier under point</li>
 </ul>
 
 ## Meetings
