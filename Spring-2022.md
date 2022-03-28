@@ -6,6 +6,13 @@ in [Olek's Zoom](https://zoom.us/my/olekgierczak)
 
 We are continuing through [PLFA](https://plfa.github.io/). Similar to last semester, we will aim to alternate weeks between interactively reading through a chapter and doing exercises. We hope to have a leader for each exercise session to run through the problems.
 
+## Useful Keybindings Not Mentioned In Book
+
+<ul>
+    <li> C-c C-. - "agda2-goal-and-context-and-inferred": Goal type, context and inferred type</li>
+    <li> M-. - "agda2-goto-definition-keyboard": Go to definition of identifier under point</li>
+</ul>
+
 ## Meetings
 
 ### 3/21/22
