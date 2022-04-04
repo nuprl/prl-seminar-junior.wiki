@@ -11,9 +11,17 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 <ul>
     <li> "C-c C-." - "agda2-goal-and-context-and-inferred": Goal type, context and inferred type</li>
     <li> "M-." - "agda2-goto-definition-keyboard": Go to definition of identifier under point</li>
+    <li> "C-x C-u =" - "describe-char": put your cursor on a symbol to get information about it</li>
 </ul>
 
 ## Meetings
+
+### 4/04/22
+**Attendees:** Olek, Artem, John Li, Andrew
+
+**Summary:** We finished reading [Isomorphism](https://plfa.github.io/Isomorphism/), and the binary exercise (which was just copy and pasting from Induction and then constructing the record). Next time we will read [Connectives](https://plfa.github.io/Connectives/). We read just the few first sentences, and discussed how you can nest and partially apply the tuple constructor.
+
+**Homework:** None for this week!
 
 ### 3/21/22
 **Attendees:** Olek, Artem, John Li, Matt
