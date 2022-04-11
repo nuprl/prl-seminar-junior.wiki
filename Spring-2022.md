@@ -19,7 +19,7 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 ### 4/11/22
 **Attendees:** Olek, Artem, John Li, Matt
 
-**Summary:** We read through [Connectives](https://plfa.github.io/Connectives/) up before `disjunction is sum`. We noted just how fragile the constructor notation is here: spaces really matter! We also discussed how Agda seems to build in extra simplification for record types.
+**Summary:** We read through [Connectives](https://plfa.github.io/Connectives/) up before `disjunction is sum`. We noted just how fragile the constructor notation is here: spaces really matter! `⟨_,_⟩` is a function, `⟨ _ , _ ⟩` is a product, and `⟨_ ,_⟩` or any other variation is a syntax error. We also discussed how Agda seems to build in extra simplification for record types.
 
 **Homework:** Do the exercise `⇔≃×`
 
