@@ -16,6 +16,13 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 
 ## Meetings
 
+### 4/25/22
+**Attendees:** Olek, Artem, John Li
+
+**Summary:** We chatted a bit about the proof assistant stack exchange question from last week, and read through [Connectives](https://plfa.github.io/Connectives/), where we stopped at `Distribution`. 
+
+**Homework:** `⊎-comm`, `⊎-assoc`, `⊥-identityl` and `⊥-identityr`.
+
 ### 4/18/22
 **Attendees:** Olek, Artem, John Li
 
