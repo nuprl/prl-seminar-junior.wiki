@@ -4,7 +4,9 @@ in [Olek's Zoom](https://zoom.us/my/olekgierczak)
 
 ## Materials
 
-We are continuing through [PLFA](https://plfa.github.io/). Similar to last semester, we will aim to alternate weeks between interactively reading through a chapter and doing exercises. We hope to have a leader for each exercise session to run through the problems.
+Starting 5/2/22, we are now working on formalizing various PL concepts in Agda, using [this shared repo](https://github.com/nuprl/formalizations-in-agda).
+
+Here's the old plan we were following: We are continuing through [PLFA](https://plfa.github.io/). Similar to last semester, we will aim to alternate weeks between interactively reading through a chapter and doing exercises. We hope to have a leader for each exercise session to run through the problems.
 
 ## Useful Keybindings Not Mentioned In Book
 
@@ -15,6 +17,17 @@ We are continuing through [PLFA](https://plfa.github.io/). Similar to last semes
 </ul>
 
 ## Meetings
+
+### 5/2/22
+**Attendees:** Olek, Artem, John Li, Matt
+
+**Summary:** We had a long chat about the future of PL Seminar Jr, and decided that we would continue our Agda reading group in a project focused manner. The long term goal would be to make a kind of public facing wiki for PL theory done in Agda, but in the short term we plan to collaboratively formalize examples.
+
+The general structure will be that the formalizations are all opt-in, so there are no assignments. Every week, we keep the structure open ended: if anyone has something interesting they'd like to share, or a problem they'd like help with, they can use the meeting time for discussions/collaborative programming. Our default if no one has such a contribution is to collaboratively write a formalization for an example.
+
+Today, we wrote a formalization for a small arithmetic language, and heavily made use of Agda's interesting notation to cleanly write a denotational semantics. We also rewrote the typing judgements as abstract syntax, and found typechecking was nice and immediate.
+
+**Homework:** For future, we won't have any assigned homework, since formalization work is opt-in.
 
 ### 4/25/22
 **Attendees:** Olek, Artem, John Li
